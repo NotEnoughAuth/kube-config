@@ -51,30 +51,30 @@ spec:
             # Use 'managed' if connecting to open-appsec SaaS portal
             mode: managed
             # Required if connecting to SaaS
-            userEmail: ENC[AES256_GCM,data:1H/5ffWOI0Ep4FkuMVaTIQ==,iv:M9zF9wrniTO4b7DOfmq1Xw3aTj4Y+kRz197hzh+viLc=,tag:uZ96YOGbriWYouTXfhczSg==,type:str]
+            userEmail: ENC[AES256_GCM,data:pmP0gbr+L7VVHjTq6w+JkQ==,iv:nki90h9JepPVoE8So8FRsoJ8SWq1hrc14ZbWFkb8TMo=,tag:Ij64XSnMfLxiNABYI5SepQ==,type:str]
             # Provided by open-appsec portal if using managed mode
-            agentToken: ENC[AES256_GCM,data:4+xw9cIThTnGv/IIPYOFlBNv8VneaqzzHAN8mSakwn9Z83la3WvFSHxryAol7tShWEUvqOrEgIaoq4CnEg1+OXX58v31WigOGdor,iv:4eo+xVVdzx/UPNJdfPxLSgNT/ag7SYcjJMzQ0ptwvOM=,tag:CNDDWqaV1yta8vJJ18FxTw==,type:str]
+            agentToken: ENC[AES256_GCM,data:w4tJ+TPXe4S6/9LJIUylPn7KsY2ZIpx1O5Kd1ExQfR+c65whVGNsrapfW4TKjV7y7l164lf4jaBuY+0i+l4rrWBiuhQas2lKShRe,iv:JQ6f1i0s2Aqf1KzPo+tWXztfKrXxxRazG9TTEskLudk=,tag:t++3HU67Pvk13S8Q6Uemag==,type:str]
             persistence:
                 # Set to true if persistent storage is available for ML learning
                 enabled: true
-                storageClass: ceph-filesystem
-                #     learning:
-                #         # Set to true if persistent storage is available for ML learning
-                #         storageClass:
-                #             name: ceph-filesystem
-                #             accessModes: ReadWriteMany
+                # storageClass: ceph-filesystem
+                learning:
+                    # Set to true if persistent storage is available for ML learning
+                    storageClass:
+                        name: ceph-filesystem
+                        accessModes: ReadWriteMany
 sops:
     age:
         - enc: |
             -----BEGIN AGE ENCRYPTED FILE-----
-            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBnbUNyVTRHL2Q0NWdDQm5u
-            ZEFSZUxtdmxyOFF2RlppZEJvSG1LMVJMMWwwCjUyUXM1a3hBNmtxdG9KZjZGMWpU
-            bEh4WWNzWmpsK3dodXhPeEFlSG9uK2sKLS0tIFFzTEYvRG0yV1ZrbU94QTZualdw
-            RFZVQmVFNkcza2Y0YmNhZUVQR3FiSWcKjhsqhn/E8+6ld2EJe+PuL63wsMg1b3Pt
-            W+sGPgaqVjSVCjzZWGuTuFwrgJ/d9SqGpGSXl95AyxzarWNZLkFHxw==
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB3V2RjeE9wR0d4MDdtT1Fh
+            K2hra0JmSHkwM3hBUy9IdG4yMURVT0FXMmxRCjAyRU9PajNGbnMzb1Q0Z2laMkky
+            Q0RPa1hscnkwOEdTRFlYSUFYK25TTnMKLS0tIG9jNmFaRlNsenp5YTZMdmg1N2I4
+            a0VpM01sQVRkN3pPZVNNU0R2cTNlcUUKirbwaG8MHyChVYwHDGfY1oi9KDT0lEoK
+            S4z7N/6r1DcCHDxHIN7Mgc10dp9sKeENq8DA/gHMjfWHlwkLTLJsgA==
             -----END AGE ENCRYPTED FILE-----
           recipient: age1jnxnx6ppeusvyhuqqk2n8ak2ntvj8pkc223yjfve500au0jyp42q9ckf20
     encrypted_regex: ^(userEmail|agentToken)$
-    lastmodified: "2026-10-22T18:06:38Z"
-    mac: ENC[AES256_GCM,data:qu3j9d55bU8yM62EV5jip0tJxkRJE7f8vs6rDY4jBXAa7PQrdE6wExBWnbWvZx+NcypweYn9Su6xSOrcIrTfMkanBUsZliH5hA0JF/cNPTpGD8zDHAabPLuiPi3UPHqKbeGyd9rPKSdUKOFAaLuVj4sC3IHUsVWv5RMmJllrFyw=,iv:bATAQqAfKjGY4uwjzQwt/QNHGwpPn9HIAKq4GDQ5FdI=,tag:tAybm7vQY2VaUBC/3jT8GA==,type:str]
+    lastmodified: "2026-12-25T17:17:16Z"
+    mac: ENC[AES256_GCM,data:UKtgCXoqX4y1Aui+j1z6voSFqdv/P1RO5AEEN2jPcMZMLUqlBttALb2iTFodT6ZtIQrEvUy/hNi+VbXGxXgmh5fYFvq6nRY/sJJQYBdA/LEC8tLNt0QyWafnbN76o5ReDKVRFka7rHEj54CxER4XofZIB/tV5XtYTegayRn+E80=,iv:qqS4h/ZtLMCQkAIfibQC/c4fBmFovOkk/Cr0OSewB5s=,tag:j+obl+46iVXC+LU7MOk8oA==,type:str]
     version: 3.13.2
